@@ -1,5 +1,29 @@
 # Axxia Linux Changes
 
+# Linux 4.9, Axxia 1.14 Changes
+
+* Update the PCI LOS work around to make sure the configuration gets
+  put back to normal when the speed changes from gen1 to gen2/gen3.
+* Support additional SPI flash devices (Winbond W25Q128JVSIM and
+  Cypress S25FL128L).
+* EDAC updates.
+	* Change default log settings -- nothing on the console.
+	* Add 6700 support.
+	* Fix issue with DDR retention reset and the use of the
+          scratch register.
+* Only update coresight on 6700 hardware, not simulation.
+* Create a custom gpio driver for Axxia as the interrupt structure is
+  different.
+* Include a device tree for the axm5612.
+* Fix compile errors when CONFIG_PCI_MSI is not defined.
+* Axxia network interface cleanup.
+	* Remove unused reference, CONFIG_NET_VENDOR_LSI.
+	* Include dependecy on Axxia MDIO.
+
+# Linux 4.9, Axxia 1.13 Changes
+
+* Update from 4.9.49 to 4.9.61.
+
 # Linux 4.9, Axxia 1.12 Changes
 
 * Update coresight hardware tracing support to include all clusters on 6700.
@@ -18,7 +42,7 @@
 
 # Linux 4.9, Axxia 1.10 Changes
 
-* Rebase from Linux 4.9.36 to 4.8.49.
+* Rebase from Linux 4.9.36 to 4.9.49.
 
 # Linux 4.9, Axxia 1.9 Changes
 

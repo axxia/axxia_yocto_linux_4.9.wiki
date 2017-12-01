@@ -58,6 +58,12 @@ use
     standard/axxia-dev/base_axxia_1.9
     standard/preempt-rt/axxia-dev/base_axxia_rt_1.9
 
+For releases after axxia_1.9/axxia_rt_1.9 through axxia_1.12/axxia_rt_1.12,
+use
+
+    standard/axxia-dev/base_axxia_1.12
+    standard/preempt-rt/axxia-dev/base_axxia_rt_1.12
+
 After that, use
 
       standard/axxia-dev/base
