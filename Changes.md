@@ -1,5 +1,40 @@
 # Axxia Linux Changes
 
+# Linux 4.9, Axxia 1.19 Changes
+
+* Use level sensitive interrupts in the MSI interrupt handling code.
+* Extend EDAC CMEM/SMEM debug config for 5600 and 6700.
+* EDAC updates
+  * CMEM/SMEM driver trace capabilities added
+  * CMEM/SMEM cpu0 affinity used
+  * SMEM code maintainability improved
+  * CMEM multiple ca parity error event added
+  * CMEM mpr dump on signal bit [21]
+  * CMEM clear mr5 ca parity error flag added
+  * CMEM irq storm fix
+
+# Linux 4.9, Axxia 1.18 Changes
+
+* Update from 4.9.78 to 4.9.82.
+
+# Linux 4.9, Axxia 1.17 Changes
+
+* Update from 4.9.65 to 4.9.78.
+
+# Linux 4.9, Axxia 1.16 Changes
+
+* Update from 4.9.61 to 4.9.65.
+* Use the latest Yocto branches.  This means standard/axxia/base and
+  standard/preempt-rt/axxia/base (from Yocto) match
+  standard/axxia-dev/base and standard/preempt-rt/axxia-dev/base with
+  the exception of the default configurations.
+
+# Linux 4.9, Axxia 1.15 Changes
+
+* Support the Axxia reset driver and, optionally, DDR retention resets.
+* Backport the commits necessary to boot reliably with the Preempt-RT
+  patches and debug configuration.
+
 # Linux 4.9, Axxia 1.14 Changes
 
 * Update the PCI LOS work around to make sure the configuration gets
