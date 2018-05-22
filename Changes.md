@@ -1,5 +1,10 @@
 # Axxia Linux Changes
 
+# Linux 4.9, Axxia 1.20 Changes
+
+* Fix a bug in the EDAC driver.  Don't set interrupt thread affinity
+  when interrupts are not in use.
+
 # Linux 4.9, Axxia 1.19 Changes
 
 * Use level sensitive interrupts in the MSI interrupt handling code.
