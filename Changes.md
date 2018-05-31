@@ -1,5 +1,16 @@
 # Axxia Linux Changes
 
+# Linux 4.9, Axxia 1.22 Changes
+
+* Allow non-secure access to the CCN registers.  This is required, for
+  example, to implement some work arounds.
+
+# Linux 4.9, Axxia 1.21 Changes
+
+* Update to MSI/MSIx interrupt support.  As only one is supported at a
+  time, select which one is supported based on the first interrupt
+  allocation.
+
 # Linux 4.9, Axxia 1.20 Changes
 
 * Fix a bug in the EDAC driver.  Don't set interrupt thread affinity
