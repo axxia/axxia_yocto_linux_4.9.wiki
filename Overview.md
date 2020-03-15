@@ -88,6 +88,20 @@ use
     standard/axxia-dev/base_axxia_1.18
     standard/preempt-rt/axxia-dev/base_axxia_rt_1.18
 
+For releases axxia_1.19/axxia_rt_1.19 through axxia_1.23/axxia_rt_1.23
+use
+
+    standard/axxia-dev/base_axxia_1.23
+    standard/preempt-rt/axxia-dev/base_axxia_rt_1.23
+
+Releases 1.24 and 1.25 are no longer avaiable (lost in a rebase).
+
+For axxia_1.26/axxia_rt_1.26
+use
+
+    standard/axxia-dev/base_axxia_1.26
+    standard/preempt-rt/axxia-dev/base_axxia_rt_1.26
+
 After that, use
 
       standard/axxia-dev/base

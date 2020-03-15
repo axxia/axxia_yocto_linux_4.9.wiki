@@ -1,5 +1,30 @@
 # Axxia Linux Changes
 
+# Linux 4.9, Axxia 1.28 Changes
+
+* Add a lock to the MDIO bus for 5600 and 6700.
+* Fix static analysis warnings.
+
+# Linux 4.9, Axxia 1.27 Changes
+
+* Rebase from 4.9.128 to 4.9.155
+
+# Linux 4.9, Axxia 1.26 Changes
+
+* Rebase from 4.9.113 to 4.9.128
+
+# Linux 4.9, Axxia 1.25 Changes
+
+* Include a merge conflict fix from upstream in preempt-rt branch.
+
+# Linux 4.9, Axxia 1.24 Changes
+
+* Rebase from 4.9.82 to 4.9.113.
+
+# Linux 4.9, Axxia 1.23 Changes
+
+* EDAC fix for interrupt storm issue from the SMEM controller.
+
 # Linux 4.9, Axxia 1.22 Changes
 
 * Allow non-secure access to the CCN registers.  This is required, for
